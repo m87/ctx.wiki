@@ -1,5 +1,6 @@
-## Administrative Commands
+# Commands
 
+## Administrative Commands
 These commands manage the storage and configuration files used by ctx.
 
 
