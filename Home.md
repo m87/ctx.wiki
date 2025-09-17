@@ -5,7 +5,7 @@ You can easily switch between contexts, list them, and generate summaries of you
 
 ## Basic commands
 ### Switch to a Context
-```
+```bash
 ctx sw "new context"
 ```
 
@@ -14,7 +14,7 @@ ctx sw "new context"
 * Running the same command again will switch back into that context.
 
 ### Free Current Context
-```
+```bash
 ctx free
 ```
 
@@ -22,21 +22,21 @@ ctx free
 * No active context remains after running this command.
 
 ### List Contexts
-```
+```bash
 ctx ls
 ```
 
 * Displays a list of all available contexts.
 
 **With Intervals**
-```
+```bash
 ctx ls -v
 ```
 
 * Displays contexts with their recorded intervals (time periods when they were active).
 
 ### Daily Summary
-```
+```bash
 ctx summary day 2025-09-04 -r minute
 ```
 
@@ -44,7 +44,7 @@ ctx summary day 2025-09-04 -r minute
 * `-r minute` specifies the resolution of reporting (here: by minute).
 
 ### Delete context
-```
+```bash
 ctx delete "context"
 ```
 
@@ -52,7 +52,7 @@ ctx delete "context"
 
 
 ### Example workflow
-```
+```bash
 # Morning: start with feature development
 ctx sw "Development"
 
@@ -80,7 +80,7 @@ ctx delete "Code Review"
 Most commands that present data support additional switches for integration into your own workflows:
 
 ### JSON Output
-```
+```bash
 ctx ls -j
 ```
 
@@ -88,12 +88,12 @@ ctx ls -j
 * Can be piped into tools like jq for processing in custom workflows.
 
 **Example**
-```
+```bash
 ctx summary day 2025-09-04 -r minute -j | jq '.'
 ```
 
 ### Shell-Friendly Output
-```
+```bash
 ctx ls -s
 ```
 
