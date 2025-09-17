@@ -53,13 +53,13 @@ ctx delete "context"
 
 ### Example workflow
 ```
-# Start working in a new context
+# Morning: start with feature development
 ctx sw "Development"
 
-# Switch to another context
+# Afternoon: switch to code review
 ctx sw "Code Review"
 
-# End current context
+# Wrap up the day
 ctx free
 
 # List contexts
