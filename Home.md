@@ -1,1 +1,76 @@
-Welcome to the ctx wiki!
+# Getting started
+Ctx is a lightweight tool for managing tasks by grouping them into contexts.
+A context represents a working mode, project, or focus area.
+You can easily switch between contexts, list them, and generate summaries of your work.
+
+## Basic commands
+### Switch to a Context
+```
+ctx sw "new context"
+```
+
+* Switches to the specified context.
+* If the context does not exist, it will be created automatically.
+* Running the same command again will switch back into that context.
+
+### Free Current Context
+```
+ctx free
+```
+
+* Ends work in the current context.
+* No active context remains after running this command.
+
+### List Contexts
+```
+ctx ls
+```
+
+* Displays a list of all available contexts.
+
+**With Intervals**
+```
+ctx ls -v
+```
+
+* Displays contexts with their recorded intervals (time periods when they were active).
+
+### Daily Summary
+```
+ctx summary day 2025-09-04 -r minute
+```
+
+* Generates a daily summary of context usage.
+* `-r minute` specifies the resolution of reporting (here: by minute).
+
+### Delete context
+```
+ctx delete "context"
+```
+
+*Removes the context.
+
+
+### Example workflow
+```
+# Start working in a new context
+ctx sw "Development"
+
+# Switch to another context
+ctx sw "Code Review"
+
+# End current context
+ctx free
+
+# List contexts
+ctx ls
+
+# List contexts with intervals
+ctx ls -v
+
+# Get daily summary
+ctx summary day 2025-09-04 -r minute
+
+# Remove an interval
+ctx delete "Code Review"
+```
