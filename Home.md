@@ -74,3 +74,28 @@ ctx summary day 2025-09-04 -r minute
 # Remove an interval
 ctx delete "Code Review"
 ```
+
+
+## Integration
+Most commands that present data support additional switches for integration into your own workflows:
+
+### JSON Output
+```
+ctx ls -j
+```
+
+* Returns the output in JSON format.
+* Can be piped into tools like jq for processing in custom workflows.
+
+**Example**
+```
+ctx summary day 2025-09-04 -r minute -j | jq '.'
+```
+
+### Shell-Friendly Output
+```
+ctx ls -s
+```
+
+* Returns output in a shell-friendly format.
+* Useful for scripting and automation.
