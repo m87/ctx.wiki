@@ -1,5 +1,10 @@
 # Configuration file
 
+```yaml
+version: 0.0.5               # for future migration
+storePath: /home/test.ctx.d  # storage localization
+```
+
 # Commands
 
 ## Administrative Commands
