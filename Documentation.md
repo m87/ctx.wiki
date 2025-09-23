@@ -122,5 +122,20 @@ Delete all app files: removes the storage directory (recursively) and the per-us
 > Destructive operations: ctx admin reset deletes application files. Back up anything important before running it.
 
 
+### archive
+
+`ctx admin archive`
+`ctx adm archive`
+
+Archives all **inactive** contexts.
+
+- Inactive contexts are written to the `archive` directory.
+- Each context is saved as a separate file named `<ID>.ctx`.
+- Re-archiving a context with the **same ID** merges its data into the existing `*.ctx` file (no duplicates created).
+
+> **Note**  
+> Active contexts are skipped. To archive an active one, stop it first (e.g., with `free`), then run `archive` again.
+
+
 
   completion  Generate the autocompletion script for the specified shell
