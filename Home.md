@@ -108,6 +108,6 @@ ctx ls -s
 > - the output does not look as expected, or  
 > - any element is not presented in a user-friendly format (e.g. JSON, shell, or another output style),  
 >  
-> please report the problem in the **[Issues](../../issues)** section of the repository.  
+> please report the problem in the **[Issues](../../ctx/issues)** section of the repository.  
 >  
 > This will help us improve the presentation and ensure consistent behavior of the application.
